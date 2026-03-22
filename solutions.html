@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NERIX - Nos Solutions Technologiques Détaillées</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+     <link rel="icon" href="assets/images/ri.png">
+    <link rel="stylesheet" href="css/solutions.css">
+    <style>
+            .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('assets/images/mmm.jpeg') no-repeat center center / cover;
+            z-index: -1;
+            transition: transform 0.1s ease-out;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+       <header>
+        <a href="index.html" class="logo">
+            <img src="assets/images/ri.png" alt="Logo" class="logo-img">
+        </a>
+
+    <canvas id="particle-canvas"></canvas>
+
+        <nav class="nav-links">
+            <a href="index.html">Accueil</a>
+            
+            <div class="dropdown">
+                <a href="solutions.html"class="active">Solutions <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="solutions.html#lifesaver">LIFESAVER</a>
+                    <a href="solutions.html#hexacore">HEXACORE</a>
+                    <a href="solutions.html#lab">NERIX LAB</a>
+                    <a href="solutions.html#connect">NERIX CONNECT</a>
+                    <a href="solutions.html#ai">NERIX.AI</a>
+                </div>
+            </div>
+            
+            <a href="service.html">Services</a>
+            <a href="apropos.html">À propos</a>
+            <a href="contact.html">Contact</a>
+            <a href="recru.html">Carrières</a>
+            <a href="nerixstore.html">TechStore</a>
+        </nav>
+        
+        <div class="burger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="solution-hero">
+        <div class="hero-bg" id="heroBg" style="background-image: url('assets/images/mmm.jpg'); 
+            background-size: cover; 
+            background-position: center; 
+            background-repeat: no-repeat; 
+            width: 100%; 
+            height: 100vh;"  ></div>
+        <div class="particles" id="particles-js"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Nos Solutions Technologiques</h1>
+            <p class="hero-subtitle">Découvrez en détail nos innovations conçues pour transformer votre entreprise et répondre aux défis technologiques actuels</p>
+        </div>
+    </section>
+
+    <!-- Solution Navigation -->
+    <nav class="solution-nav">
+        <ul class="solution-nav-list">
+            <li class="solution-nav-item">
+                <a href="#connect" class="solution-nav-link active">
+                    <i class="fas fa-link"></i>
+                    <span>NERIX Connect</span>
+                </a>
+            </li>
+            <li class="solution-nav-item">
+                <a href="#ai" class="solution-nav-link">
+                    <i class="fas fa-brain"></i>
+                    <span>NERIX.AI</span>
+                </a>
+            </li>
+            <li class="solution-nav-item">
+                <a href="#lifesaver" class="solution-nav-link">
+                    <i class="fas fa-heartbeat"></i>
+                    <span>LifeSaver</span>
+                </a>
+            </li>
+            <li class="solution-nav-item">
+                <a href="#hexacore" class="solution-nav-link">
+                    <i class="fas fa-cubes"></i>
+                    <span>HEXACORE</span>
+                </a>
+            </li>
+            <li class="solution-nav-item">
+                <a href="#lab" class="solution-nav-link">
+                    <i class="fas fa-flask"></i>
+                    <span>NERIX Lab</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- NERIX Connect -->
+    <section id="connect" class="solution-section">
+        <div class="solution-header">
+            <div class="solution-icon">
+                <i class="fas fa-link floating"></i>
+            </div>
+            <div>
+                <h2 class="solution-title">NERIX Connect</h2>
+                <p class="solution-subtitle">Services Web & Réseau pour Entreprises</p>
+            </div>
+        </div>
+        
+        <div class="solution-content">
+            <div>
+                <div class="solution-description">
+                    <p>NERIX Connect est bien plus qu'une simple plateforme de services numériques. C'est un écosystème complet conçu pour répondre aux besoins croissants des PME, institutions et collectivités en matière d'infrastructure numérique et de connectivité.</p>
+                    <p>Notre solution combine puissance technologique et simplicité d'utilisation pour offrir une expérience sans friction à nos clients.</p>
+                </div>
+                
+                <div class="solution-features">
+                    <div class="feature-category">
+                        <h3 class="feature-category-title">
+                            <i class="fas fa-laptop-code"></i>
+                            Développement Web & Mobile
+                        </h3>
+                        <ul class="feature-list">
+                            <li class="feature-item">Sites vitrine sur-mesure avec gestion de contenu intuitive</li>
+                            <li class="feature-item">Boutiques e-commerce avec paiements sécurisés et gestion de stocks</li>
+                            <li class="feature-item">Applications mobiles hybrides (iOS/Android) performantes</li>
+                            <li class="feature-item">Interfaces administrateur complètes avec tableaux de bord analytiques</li>
+                            <li class="feature-item">Intégration API avec vos systèmes existants</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="feature-category">
+                        <h3 class="feature-category-title">
+                            <i class="fas fa-network-wired"></i>
+                            Infrastructure Réseau
+                        </h3>
+                        <ul class="feature-list">
+                            <li class="feature-item">Audit complet de votre infrastructure existante</li>
+                            <li class="feature-item">Conception de réseaux locaux sécurisés (LAN/VLAN)</li>
+                            <li class="feature-item">Mise en place de pare-feu et systèmes de prévention d'intrusion</li>
+                            <li class="feature-item">Configuration de réseaux sans fil haute performance</li>
+                            <li class="feature-item">Solutions de connectivité inter-sites sécurisées</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="feature-category">
+                        <h3 class="feature-category-title">
+                            <i class="fas fa-cloud"></i>
+                            Hébergement & Cloud
+                        </h3>
+                        <ul class="feature-list">
+                            <li class="feature-item">Hébergement web haute disponibilité avec SSL inclus</li>
+                            <li class="feature-item">Solutions cloud scalables avec stockage sécurisé</li>
+                            <li class="feature-item">Sauvegardes automatiques et plan de reprise d'activité</li>
+                            <li class="feature-item">Enregistrement et gestion de noms de domaine</li>
+                            <li class="feature-item">Services email professionnels avec antispam</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="tech-stack">
+                    <h3 class="tech-stack-title">Technologies Clés</h3>
+                    <div class="tech-badges">
+                        <span class="tech-badge">
+                            <i class="fab fa-html5"></i> HTML5
+                        </span>
+                        <span class="tech-badge">
+                            <i class="fab fa-css3-alt"></i> CSS3
+                        </span>
+                        <span class="tech-badge">
+                            <i class="fab fa-js"></i> JavaScript
+                        </span>
+                        <span class="tech-badge">
+                            <i class="fab fa-react"></i> React
+                        </span>
+                        <span class="tech-badge">
+                            <i class="fab fa-laravel"></i> Laravel
+                        </span>
+                        <span class="tech-badge">
+                            <i class="fas fa-database"></i> MySQL
+                        </span>
+                        <span class="tech-badge">
+                            <i class="fas fa-server"></i> Docker
+                        </span>
+                        <span class="tech-badge">
+                            <i class="fas fa-router"></i> MikroTik
+                        </span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="solution-image">
+                <img src="assets/images/qq.jpg" alt="NERIX Connect Interface">
+            </div>
+        </div>
+        
+        <div class="use-cases">
+            <h3 class="use-cases-title">Cas d'Utilisation Concrets</h3>
+            <div class="use-cases-grid">
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <h4 class="use-case-title">Boutique en ligne clé en main</h4>
+                    <p class="use-case-description">Pour un client souhaitant lancer son commerce électronique avec gestion des stocks, paiements en ligne et suivi des commandes.</p>
+                </div>
+                
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-city"></i>
+                    </div>
+                    <h4 class="use-case-title">Réseau municipal sécurisé</h4>
+                    <p class="use-case-description">Pour une mairie nécessitant interconnecter ses services avec une infrastructure réseau fiable et sécurisée.</p>
+                </div>
+                
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <h4 class="use-case-title">Plateforme éducative</h4>
+                    <p class="use-case-description">Pour une école désirant une plateforme avec cours en ligne, gestion des étudiants et espace collaboratif.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NERIX.AI -->
+    <section id="ai" class="solution-section">
+        <div class="solution-header">
+            <div class="solution-icon">
+                <i class="fas fa-brain floating"></i>
+            </div>
+            <div>
+                <h2 class="solution-title">NERIX.AI</h2>
+                <p class="solution-subtitle">Intelligence Artificielle au service du quotidien</p>
+            </div>
+        </div>
+        
+        <div class="solution-content">
+            <div>
+                <div class="solution-description">
+                    <p>NERIX.AI représente le cœur intelligent de notre écosystème technologique. Cette plateforme d'intelligence artificielle modulaire alimente toutes nos autres solutions tout en étant disponible comme produit autonome.</p>
+                    <p>Nous développons des modèles spécialement adaptés aux besoins africains, avec une attention particulière aux défis linguistiques et contextuels de la région.</p>
+                </div>
+                
+                <div class="solution-features">
+                    <div class="feature-category">
+                        <h3 class="feature-category-title">
+                            <i class="fas fa-language"></i>
+                            Traitement du Langage Naturel (NLP)
+                        </h3>
+                        <ul class="feature-list">
+                            <li class="feature-item">Chatbots multilingues avec compréhension contextuelle</li>
+                            <li class="feature-item">Analyse de sentiment et classification de texte</li>
+                            <li class="feature-item">Traduction automatique incluant des langues locales</li>
+                            <li class="feature-item">Résumé automatique de documents longs</li>
+                            <li class="feature-item">Reconnaissance vocale et synthèse de la parole</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="feature-category">
+                        <h3 class="feature-category-title">
+                            <i class="fas fa-eye"></i>
+                            Vision par Ordinateur
+                        </h3>
+                        <ul class="feature-list">
+                            <li class="feature-item">Reconnaissance faciale avec détection d'émotions</li>
+                            <li class="feature-item">Détection d'objets et classification d'images</li>
+                            <li class="feature-item">Lecture automatique de documents (OCR amélioré)</li>
+                            <li class="feature-item">Analyse vidéo en temps réel</li>
+                            <li class="feature-item">Applications médicales (détection d'anomalies)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="feature-category">
+                        <h3 class="feature-category-title">
+                            <i class="fas fa-chart-line"></i>
+                            Analyse Prédictive
+                        </h3>
+                        <ul class="feature-list">
+                            <li class="feature-item">Modèles de prévision pour les ventes et tendances</li>
+                            <li class="feature-item">Détection d'anomalies dans les données financières</li>
+                            <li class="feature-item">Optimisation des chaînes d'approvisionnement</li>
+                            <li class="feature-item">Recommandations personnalisées</li>
+                            <li class="feature-item">Maintenance prédictive pour équipements industriels</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="tech-stack">
+                    <h3 class="tech-stack-title">Technologies Clés</h3>
+                    <div class="tech-badges">
+                        <span class="tech-badge">
+                            <i class="fab fa-python"></i> Python
+                        </span>
+                        <span class="tech-badge">
+                            <i class="fas fa-robot"></i> TensorFlow
+                        </span>
+                        <span class="tech-badge">
+                            <i class="fas fa-brain"></i> PyTorch
+                        </span>
+                        <span class="tech-badge">
+                            <i class="fas fa-comment"></i> spaCy
+                        </span>
+                        <span class="tech-badge">
+                            <i class="fas fa-camera"></i> OpenCV
+                        </span>
+                        <span class="tech-badge">
+                            <i class="fas fa-bolt"></i> FastAPI
+                        </span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="solution-image">
+                <img src="assets/images/jj.jpg" alt="NERIX.AI Dashboard">
+            </div>
+        </div>
+        
+        <div class="use-cases">
+            <h3 class="use-cases-title">Applications Concrètes</h3>
+            <div class="use-cases-grid">
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h4 class="use-case-title">Assistant Client Multilingue</h4>
+                    <p class="use-case-description">Pour une banque nécessitant un chatbot comprenant le français, l'anglais et des langues locales pour le service client.</p>
+                </div>
+                
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h4 class="use-case-title">Surveillance Intelligente</h4>
+                    <p class="use-case-description">Pour un aéroport désirant détecter automatiquement les comportements suspects ou objets abandonnés.</p>
+                </div>
+                
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-file-invoice"></i>
+                    </div>
+                    <h4 class="use-case-title">Traitement Automatique de Documents</h4>
+                    <p class="use-case-description">Pour une administration devant digitaliser et classifier des milliers de documents papier.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LifeSaver -->
+    <section id="lifesaver" class="solution-section">
+        <div class="solution-header">
+            <div class="solution-icon">
+                <i class="fas fa-heartbeat floating"></i>
+            </div>
+            <div>
+                <h2 class="solution-title">LifeSaver</h2>
+                <p class="solution-subtitle">Plateforme intelligente de secours & santé</p>
+            </div>
+        </div>
+        
+        <div class="solution-content">
+            <div>
+                <div class="solution-description">
+                    <p>LifeSaver est bien plus qu'une application de santé - c'est un écosystème complet qui relie les citoyens, les services de secours et les établissements de santé en temps réel.</p>
+                    <p>Notre solution combine matériel connecté, applications mobiles et intelligence artificielle pour sauver des vies et améliorer la prise en charge médicale.</p>
+                </div>
+                
+                <div class="solution-features">
+                    <div class="feature-category">
+                        <h3 class="feature-category-title">
+                            <i class="fas fa-bell"></i>
+                            Système d'Urgence
+                        </h3>
+                        <ul class="feature-list">
+                            <li class="feature-item">Alerte d'urgence en un clic avec géolocalisation précise</li>
+                            <li class="feature-item">Bouton physique connecté pour les personnes âgées</li>
+                            <li class="feature-item">Notification simultanée aux secours, proches et hôpitaux</li>
+                            <li class="feature-item">Directives en temps réel jusqu'à l'arrivée des secours</li>
+                            <li class="feature-item">Intégration avec les centres d'appels d'urgence locaux</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="feature-category">
+                        <h3 class="feature-category-title">
+                            <i class="fas fa-file-medical"></i>
+                            Dossier Médical
+                        </h3>
+                        <ul class="feature-list">
+                            <li class="feature-item">Fiche médicale numérique accessible en situation d'urgence</li>
+                            <li class="feature-item">Historique médical complet et sécurisé</li>
+                            <li class="feature-item">Alertes pour allergies et contre-indications médicamenteuses</li>
+                            <li class="feature-item">Carte LifeSaver avec QR code d'identification</li>
+                            <li class="feature-item">Partage contrôlé des données avec professionnels de santé</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="feature-category">
+                        <h3 class="feature-category-title">
+                            <i class="fas fa-chart-bar"></i>
+                            Santé Publique
+                        </h3>
+                        <ul class="feature-list">
+                            <li class="feature-item">Cartographie en temps réel des urgences médicales</li>
+                            <li class="feature-item">Détection précoce d'épidémies via l'IA</li>
+                            <li class="feature-item">Statistiques anonymisées pour la recherche médicale</li>
+                            <li class="feature-item">Optimisation des ressources hospitalières</li>
+                            <li class="feature-item">Système d'alerte pour les crises sanitaires</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="tech-stack">
+                    <h3 class="tech-stack-title">Technologies Clés</h3>
+                    <div class="tech-badges">
+                        <span class="tech-badge">
+                            <i class="fab fa-react"></i> React Native
+                        </span>
+                        <span class="tech-badge">
+                            <i class="fas fa-fire"></i> Firebase
+                        </span>
+                        <span class="tech-badge">
+                            <i class="fas fa-map-marked-alt"></i> Google Maps API
+                        </span>
+                        <span class="tech-badge">
+                            <i class="fas fa-qrcode"></i> QR Code API
+                        </span>
+                        <span class="tech-badge">
+                            <i class="fas fa-microchip"></i> IoT Hardware
+                        </span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="solution-image">
+                <img src="assets/images/lifesaver (1).webp" alt="LifeSaver Application">
+            </div>
+        </div>
+        
+        <div class="use-cases">
+            <h3 class="use-cases-title">Scénarios d'Urgence</h3>
+            <div class="use-cases-grid">
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-car-crash"></i>
+                    </div>
+                    <h4 class="use-case-title">Accident de la Route</h4>
+                    <p class="use-case-description">Alerte automatique aux secours avec position exacte et informations médicales des victimes.</p>
+                </div>
+                
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h4 class="use-case-title">Arrêt Cardiaque</h4>
+                    <p class="use-case-description">Guidage pas à pas pour la RCP et localisation des défibrillateurs les plus proches.</p>
+                </div>
+                
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-allergies"></i>
+                    </div>
+                    <h4 class="use-case-title">Réaction Allergique</h4>
+                    <p class="use-case-description">Alerte aux urgences avec accès immédiat au protocole de soins du patient.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HEXACORE -->
+    <section id="hexacore" class="solution-section">
+        <div class="solution-header">
+            <div class="solution-icon">
+                <i class="fas fa-cubes floating"></i>
+            </div>
+            <div>
+                <h2 class="solution-title">HEXACORE</h2>
+                <p class="solution-subtitle">Système digital modulaire pour entreprises</p>
+            </div>
+        </div>
+        
+        <div class="solution-content">
+            <div>
+                <div class="solution-description">
+                    <p>HEXACORE représente l'aboutissement de notre vision pour la digitalisation des entreprises africaines. Cette plateforme tout-en-un offre une suite complète de modules interconnectés qui s'adaptent à la croissance de votre organisation.</p>
+                    <p>Contrairement aux solutions rigides du marché, HEXACORE évolue avec votre entreprise, vous permettant d'activer ou désactiver des modules selon vos besoins actuels.</p>
+                </div>
+                
+                <div class="solution-features">
+                    <div class="feature-category">
+                        <h3 class="feature-category-title">
+                            <i class="fas fa-users"></i>
+                            Gestion Relation Client (CRM)
+                        </h3>
+                        <ul class="feature-list">
+                            <li class="feature-item">Suivi 360° des clients et prospects</li>
+                            <li class="feature-item">Automatisation des campagnes marketing</li>
+                            <li class="feature-item">Gestion des pipelines de vente</li>
+                            <li class="feature-item">Analyse prédictive des comportements clients</li>
+                            <li class="feature-item">Intégration avec canaux sociaux et email</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="feature-category">
+                        <h3 class="feature-category-title">
+                            <i class="fas fa-boxes"></i>
+                            Gestion des Opérations (ERP)
+                        </h3>
+                        <ul class="feature-list">
+                            <li class="feature-item">Gestion des stocks en temps réel</li>
+                            <li class="feature-item">Chaîne d'approvisionnement intelligente</li>
+                            <li class="feature-item">Suivi de production et contrôle qualité</li>
+                            <li class="feature-item">Maintenance des équipements</li>
+                            <li class="feature-item">Planification des ressources</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="feature-category">
+                        <h3 class="feature-category-title">
+                            <i class="fas fa-money-bill-wave"></i>
+                            Finance & Comptabilité
+                        </h3>
+                        <ul class="feature-list">
+                            <li class="feature-item">Facturation électronique et gestion des paiements</li>
+                            <li class="feature-item">Comptabilité automatique avec rapports fiscaux</li>
+                            <li class="feature-item">Gestion des dépenses et notes de frais</li>
+                            <li class="feature-item">Prévisions financières et analyse des performances</li>
+                            <li class="feature-item">Intégration avec les systèmes bancaires</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="tech-stack">
+                    <h3 class="tech-stack-title">Technologies Clés</h3>
+                    <div class="tech-badges">
+                        <span class="tech-badge">
+                            <i class="fab fa-laravel"></i> Laravel
+                        </span>
+                        <span class="tech-badge">
+                            <i class="fab fa-react"></i> React.js
+                        </span>
+                        <span class="tech-badge">
+                            <i class="fas fa-database"></i> MySQL
+                        </span>
+                        <span class="tech-badge">
+                            <i class="fab fa-node-js"></i> Node.js
+                        </span>
+                        <span class="tech-badge">
+                            <i class="fas fa-project-diagram"></i> GraphQL
+                        </span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="solution-image">
+                <img src="assets/images/hexa.jpeg" alt="HEXACORE Interface">
+            </div>
+        </div>
+        
+        <div class="use-cases">
+            <h3 class="use-cases-title">Modules Disponibles</h3>
+            <div class="use-cases-grid">
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h4 class="use-case-title">Gestion Logistique</h4>
+                    <p class="use-case-description">Optimisation des routes de livraison et suivi en temps réel des marchandises.</p>
+                </div>
+                
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h4 class="use-case-title">Ressources Humaines</h4>
+                    <p class="use-case-description">Gestion des employés, paie, congés et évaluations de performance.</p>
+                </div>
+                
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <h4 class="use-case-title">Business Intelligence</h4>
+                    <p class="use-case-description">Tableaux de bord interactifs et analyses prédictives pour la prise de décision.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NERIX Lab -->
+    <section id="lab" class="solution-section">
+        <div class="solution-header">
+            <div class="solution-icon">
+                <i class="fas fa-flask floating"></i>
+            </div>
+            <div>
+                <h2 class="solution-title">NERIX Lab</h2>
+                <p class="solution-subtitle">Drones, IoT & Robotique</p>
+            </div>
+        </div>
+        
+        <div class="solution-content">
+            <div>
+                <div class="solution-description">
+                    <p>NERIX Lab est notre laboratoire d'innovation où nous repoussons les limites des technologies émergentes. Ce département combine recherche appliquée et développement pratique pour créer des solutions concrètes aux défis africains.</p>
+                    <p>Nos prototypes deviennent souvent des produits à part entière, comme nos drones de surveillance ou nos capteurs agricoles intelligents.</p>
+                </div>
+                
+                <div class="solution-features">
+                    <div class="feature-category">
+                        <h3 class="feature-category-title">
+                            <i class="fas fa-drone"></i>
+                            Systèmes Drone
+                        </h3>
+                        <ul class="feature-list">
+                            <li class="feature-item">Drones autonomes pour la surveillance de territoires</li>
+                            <li class="feature-item">Cartographie aérienne et modélisation 3D</li>
+                            <li class="feature-item">Livraison médicale en zones reculées</li>
+                            <li class="feature-item">Inspection d'infrastructures (lignes électriques, ponts)</li>
+                            <li class="feature-item">Agriculture de précision (analyse des cultures)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="feature-category">
+                        <h3 class="feature-category-title">
+                            <i class="fas fa-sensor"></i>
+                            Internet des Objets (IoT)
+                        </h3>
+                        <ul class="feature-list">
+                            <li class="feature-item">Capteurs environnementaux (qualité de l'air, eau)</li>
+                            <li class="feature-item">Suivi d'actifs en temps réel (géolocalisation)</li>
+                            <li class="feature-item">Maisons et villes intelligentes</li>
+                            <li class="feature-item">Monitoring industriel (température, vibration)</li>
+                            <li class="feature-item">Solutions énergétiques intelligentes</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="feature-category">
+                        <h3 class="feature-category-title">
+                            <i class="fas fa-robot"></i>
+                            Robotique Autonome
+                        </h3>
+                        <ul class="feature-list">
+                            <li class="feature-item">Assistants robotisés pour personnes âgées</li>
+                            <li class="feature-item">Nettoyage et maintenance automatique</li>
+                            <li class="feature-item">Logistique et gestion d'entrepôt</li>
+                            <li class="feature-item">Robots éducatifs pour l'enseignement STEM</li>
+                            <li class="feature-item">Prototypes pour l'agriculture automatisée</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="tech-stack">
+                    <h3 class="tech-stack-title">Technologies Clés</h3>
+                    <div class="tech-badges">
+                        <span class="tech-badge">
+                            <i class="fas fa-microchip"></i> C++
+                        </span>
+                        <span class="tech-badge">
+                            <i class="fab fa-python"></i> Python
+                        </span>
+                        <span class="tech-badge">
+                            <i class="fas fa-robot"></i> ROS
+                        </span>
+                        <span class="tech-badge">
+                            <i class="fas fa-brain"></i> TensorFlow Lite
+                        </span>
+                        <span class="tech-badge">
+                            <i class="fas fa-satellite-dish"></i> LoRa
+                        </span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="solution-image">
+                <img src="assets/images/ee.jpg" alt="NERIX Lab Prototypes">
+            </div>
+        </div>
+        
+        <div class="use-cases">
+            <h3 class="use-cases-title">Projets en Cours</h3>
+            <div class="use-cases-grid">
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h4 class="use-case-title">Drone Agricole Intelligent</h4>
+                    <p class="use-case-description">Pour l'analyse des cultures et l'application ciblée d'engrais/pesticides.</p>
+                </div>
+                
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-hand-holding-medical"></i>
+                    </div>
+                    <h4 class="use-case-title">Robot Assistant Médical</h4>
+                    <p class="use-case-description">Pour le transport autonome de médicaments dans les hôpitaux.</p>
+                </div>
+                
+                <div class="use-case-card">
+                    <div class="use-case-icon">
+                        <i class="fas fa-water"></i>
+                    </div>
+                    <h4 class="use-case-title">Réseau de Capteurs Hydriques</h4>
+                    <p class="use-case-description">Pour le monitoring de la qualité de l'eau en temps réel.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+      <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>À propos de NERIX</h3>
+                <p>NERIX combine technologie, créativité et intelligence pour bâtir des solutions numériques puissantes et adaptées aux réalités africaines et internationales.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#tiktok.com/@nerix54"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://www.linkedin.com/in/ange-emmanuel-stephane-adjé-0015472b9"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Nos Services</h3>
+                <a href="service.html">Développement Web</a>
+                <a href="service.html">Applications Mobiles</a>
+                <a href="service.html">Intelligence Artificielle</a>
+                <a href="service.html">E-commerce</a>
+                <a href="service.html">Design UI/UX</a>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Solutions</h3>
+                <a href="solutions.html">HEXACORE</a>
+                <a href="solutions.html">LifeSaver</a>
+                <a href="solutions.html">NERIX Lab</a>
+                <a href="solutions.html">NERIX Connect</a>
+                <a href="solutions.html">NERIX.AI</a>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Contact</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Abidjan, Côte d'Ivoire</p>
+                <a href="tel:+2250575776919"><i class="fas fa-phone"></i> +225 05 75 77 69 19</a>
+                <a href="tel:+2250575776919"><i class="fas fa-phone"></i> +225 05 03 70 55 33</a>
+                <a href="tel:+2250575776919"><i class="fas fa-phone"></i> +225 05 56 13 02 45</a>
+                <a href="mailto:NerixInnov@gmail.com"><i class="fas fa-envelope"></i>NerixInnov@gmail.com</a>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2025 NERIX. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+<script src="js/solutions.js"></script>
+</body>
+</html>

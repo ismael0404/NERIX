@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NerixTechStore - Bientôt Disponible</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/shop.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <a href="index.html" class="logo">
+            <img src="assets/images/ri.png" alt="Logo" class="logo-img">
+        </a>
+
+        <canvas id="particle-canvas"></canvas>
+
+        <nav class="nav-links">
+            <a href="index.html">Accueil</a>
+            
+            <div class="dropdown">
+                <a href="solutions.html">Solutions <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="solutions.html#lifesaver">LIFESAVER</a>
+                    <a href="solutions.html#hexacore">HEXACORE</a>
+                    <a href="solutions.html#lab">NERIX LAB</a>
+                    <a href="solutions.html#connect">NERIX CONNECT</a>
+                    <a href="solutions.html#ai">NERIX.AI</a>
+                </div>
+            </div>
+            
+            <a href="service.html">Services</a>
+            <a href="apropos.html">À propos</a>
+            <a href="contact.html">Contact</a>
+            <a href="recrutement.html">Carrières</a>
+            <a href="nerixstore.html">TechStore</a>
+        </nav>
+        
+        <div class="burger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="store-hero">
+        <div class="hero-bg" id="heroBg" style="background-image: url('assets/images/shop.jpg'); 
+            background-size: cover; 
+            background-position: center; 
+            background-repeat: no-repeat; 
+            opacity: 0.6;
+            width: 100%; 
+            height: 100vh;" ></div>
+        <div class="particles" id="particles"></div>
+        <div class="hero-content"> 
+            <div class="hero-badge">Bientôt Disponible</div>
+            <h1 class="hero-title">NerixTechStore</h1>
+            <p class="hero-subtitle">La boutique en ligne ultime pour les produits technologiques innovants de NERIX. Découvrez une expérience d'achat révolutionnaire.</p>
+            <a href="#notification" class="hero-button">Être Notifié du Lancement <i class="fas fa-bell"></i></a>
+        </div>
+    </section>
+
+    <!-- Coming Soon Section -->
+    <section class="coming-soon-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">En Cours de Conception</h2>
+                <p class="section-subtitle">Nous travaillons dur pour créer une expérience d'achat exceptionnelle</p>
+            </div>
+            
+            <div class="coming-soon-card">
+                <div class="coming-soon-icon">
+                    <i class="fas fa-cogs"></i>
+                </div>
+                <h3 class="coming-soon-title">NerixTechStore Arrive Bientôt</h3>
+                <p class="coming-soon-text">Notre équipe d'experts travaille sans relâche pour développer une plateforme de vente en ligne révolutionnaire qui redéfinira votre expérience d'achat de produits technologiques. Soyez parmi les premiers à découvrir nos innovations exclusives.</p>
+                
+                <div class="countdown">
+                    <div class="countdown-item">
+                        <div class="countdown-number" id="days">00</div>
+                        <div class="countdown-label">Jours</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-number" id="hours">00</div>
+                        <div class="countdown-label">Heures</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-number" id="minutes">00</div>
+                        <div class="countdown-label">Minutes</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-number" id="seconds">00</div>
+                        <div class="countdown-label">Secondes</div>
+                    </div>
+                </div>
+                
+                <a href="#notification" class="hero-button">Rester Informé <i class="fas fa-paper-plane"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Pourquoi NerixTechStore ?</h2>
+                <p class="section-subtitle">Une expérience d'achat révolutionnaire conçue pour les passionnés de technologie</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3 class="feature-title">Livraison Instantanée</h3>
+                    <p class="feature-description">Recevez vos produits en moins de 24h grâce à notre réseau de livraison par drone et notre technologie de transport quantique.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-cog"></i>
+                    </div>
+                    <h3 class="feature-title">Personnalisation Avancée</h3>
+                    <p class="feature-description">Chaque produit est personnalisable selon vos préférences, avec des options de configuration uniques et exclusives.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 class="feature-title">Support Premium</h3>
+                    <p class="feature-description">Notre équipe d'experts est disponible 24h/24 et 7j/7 pour vous accompagner dans l'utilisation de vos produits NERIX.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-recycle"></i>
+                    </div>
+                    <h3 class="feature-title">Éco-Responsable</h3>
+                    <p class="feature-description">Tous nos produits sont conçus avec des matériaux durables et respectueux de l'environnement, avec un programme de recyclage intégré.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3 class="feature-title">Sécurité Maximale</h3>
+                    <p class="feature-description">Transactions cryptées quantiquement et protection des données avancée pour garantir votre confidentialité absolue.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3 class="feature-title">Édition Exclusive</h3>
+                    <p class="feature-description">Accédez à des produits en édition limitée et des collections exclusives disponibles uniquement sur NerixTechStore.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notification Section -->
+    <section class="notification-section" id="notification">
+        <div class="notification-content">
+            <h2 class="notification-title">Soyez le Premier Informé</h2>
+            <p class="notification-text">Inscrivez-vous pour recevoir une notification exclusive lors du lancement de NerixTechStore et bénéficiez d'offres spéciales de lancement.</p>
+            <form class="notification-form" id="notificationForm">
+                <input type="email" class="notification-input" placeholder="Votre adresse e-mail" required>
+                <button type="submit" class="notification-button">S'Inscrire <i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/2250503775033" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>À propos de NERIX</h3>
+                <p>NERIX combine technologie, créativité et intelligence pour bâtir des solutions numériques puissantes et adaptées aux réalités africaines et internationales.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Nos Services</h3>
+                <a href="service.html">Développement Web</a>
+                <a href="service.html">Applications Mobiles</a>
+                <a href="service.html">Intelligence Artificielle</a>
+                <a href="service.html">E-commerce</a>
+                <a href="service.html">Design UI/UX</a>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Solutions</h3>
+                <a href="solutions.html">HEXACORE</a>
+                <a href="solutions.html">LifeSaver</a>
+                <a href="solutions.html">NERIX Lab</a>
+                <a href="solutions.html">NERIX Connect</a>
+                <a href="solutions.html">NERIX.AI</a>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Contact</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Abidjan, Côte d'Ivoire</p>
+                <a href="tel:+2250503775033"><i class="fas fa-phone"></i> +225 05 03 77 50 33</a>
+                <a href="mailto:contact@nerix.tech"><i class="fas fa-envelope"></i> NerixInnov@gmail.com</a>
+                <a href="store.html"><i class="fas fa-store"></i>NerixTechStore</a>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2025 NERIX. Tous droits réservés. NerixTechStore - En cours de conception</p>
+        </div>
+    </footer>
+
+    <script src="js/shop.js"></script>
+</body>
+</html>

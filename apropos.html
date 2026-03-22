@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NERIX - À propos de nous</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+     <link rel="icon" href="assets/images/ri.png">
+    <link rel="stylesheet" href="css/apropos.css">
+</head>
+<body>
+    <!-- Header -->
+       <header>
+        <a href="index.html" class="logo">
+            <img src="assets/images/ri.png" alt="Logo" class="logo-img">
+        </a>
+
+            <canvas id="particle-canvas"></canvas>
+
+        <nav class="nav-links">
+            <a href="index.html">Accueil</a>
+            
+            <div class="dropdown">
+                <a href="solutions.html">Solutions <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="solutions.html#lifesaver">LIFESAVER</a>
+                    <a href="solutions.html#hexacore">HEXACORE</a>
+                    <a href="solutions.html#lab">NERIX LAB</a>
+                    <a href="solutions.html#connect">NERIX CONNECT</a>
+                    <a href="solutions.html#ai">NERIX.AI</a>
+                </div>
+            </div>
+            
+            <a href="service.html">Services</a>
+            <a href="apropos.html" class="active">À propos</a>
+            <a href="contact.html">Contact</a>
+            <a href="recru.html">Carrières</a>
+              <a href="nerixstore.html">TechStore</a>
+        </nav>
+        
+        <div class="burger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="about-hero">
+        <div class="hero-bg" id="heroBg"  style="background-image: url('assets/images/uo.jpg'); 
+            background-size: cover; 
+            background-position: center; 
+            background-repeat: no-repeat; 
+            width: 100%; 
+            height: 100vh;" ></div>
+        <div class="particles" id="particles"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">NERIX : L'intelligence au cœur de la technologie</h1>
+            <p class="hero-subtitle">Chez NERIX, nous construisons des solutions technologiques innovantes qui transforment le quotidien. Alliant créativité, IA, objets connectés et expertise numérique, nous développons l'avenir digital de l'Afrique et au-delà.</p>
+        </div>
+    </section>
+
+    <!-- Identity Section -->
+    <section class="identity-section">
+        <div class="section-container">
+            <div class="identity-content">
+                <div class="identity-text">
+                    <h2 class="section-title">Qui sommes-nous ?</h2>
+                    <p>NERIX est une entreprise de technologie numérique fondée pour répondre aux besoins croissants en solutions intelligentes, digitales et durables.</p>
+                    <p>Fondée par une équipe de passionnés de technologie, d'innovation et de résolution de problèmes, NERIX est basée en Afrique mais avec une vision internationale.</p>
+                    <p>Nous intervenons dans des secteurs comme l'éducation, la santé, la finance, la logistique, le e-commerce, l'énergie et les services publics.</p>
+                    <p>Nous concevons des produits numériques sur mesure et proposons des services de développement web et mobile, IA, IOT, robotique, design UI/UX, et bien plus.</p>
+                    <div class="slogan">"L'ingéniosité africaine au service du monde numérique."</div>
+                </div>
+                <div class="identity-image">
+                    <img src="assets/images/ne.png" alt="Équipe NERIX">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="mission-section"  style="background-image: url('assets/images/gg.jpg'); 
+            background-size: cover; 
+            background-position: center; 
+            background-repeat: no-repeat; 
+            width: 100%; 
+                opacity: 0.85;
+            height: 100vh;" >
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Notre mission</h2>
+            </div>
+            <div class="mission-content">
+                <div class="mission-statement">Offrir des solutions technologiques intelligentes, inclusives et accessibles qui répondent aux défis locaux et globaux à travers l'IA, l'IOT et la créativité.</div>
+                <div class="mission-points">
+                    <div class="mission-point">
+                        <div class="point-icon"><i class="fas fa-globe-africa"></i></div>
+                        <h3 class="point-title">Réduire la fracture technologique</h3>
+                        <p class="point-description">En Afrique en rendant la technologie accessible à tous.</p>
+                    </div>
+                    <div class="mission-point">
+                        <div class="point-icon"><i class="fas fa-rocket"></i></div>
+                        <h3 class="point-title">Accélérer la digitalisation</h3>
+                        <p class="point-description">Des entreprises et institutions avec des solutions adaptées.</p>
+                    </div>
+                    <div class="mission-point">
+                        <div class="point-icon"><i class="fas fa-brain"></i></div>
+                        <h3 class="point-title">Promouvoir l'usage responsable</h3>
+                        <p class="point-description">Et intelligent de l'intelligence artificielle.</p>
+                    </div>
+                    <div class="mission-point">
+                        <div class="point-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <h3 class="point-title">Favoriser l'émergence de talents</h3>
+                        <p class="point-description">Tech grâce à nos projets open source et pédagogiques.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section><br>
+
+    <!-- Vision Section -->
+    <br><section class="vision-section" style="background-image: url('assets/images/vv.jpg'); 
+            background-size: cover; 
+            background-position: center; 
+            background-repeat: no-repeat; 
+            width: 100%; 
+            opacity: 0.85;
+            height: 100vh;" >
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Notre vision</h2>
+            </div>
+            <div class="vision-content">
+                <div class="vision-statement">Être un leader africain reconnu dans l'innovation technologique, la recherche appliquée et le développement de produits numériques intelligents.</div>
+                <div class="vision-points">
+                    <div class="vision-point">
+                        <div class="point-icon"><i class="fas fa-flag"></i></div>
+                        <h3 class="point-title">Une Afrique productrice</h3>
+                        <p class="point-description">De technologie, et non juste consommatrice.</p>
+                    </div>
+                    <div class="vision-point">
+                        <div class="point-icon"><i class="fas fa-globe"></i></div>
+                        <h3 class="point-title">Des plateformes pensées localement</h3>
+                        <p class="point-description">Mais conçues pour le monde entier.</p>
+                    </div>
+                    <div class="vision-point">
+                        <div class="point-icon"><i class="fas fa-hands-helping"></i></div>
+                        <h3 class="point-title">Une technologie inclusive</h3>
+                        <p class="point-description">Utile et humaine au service de tous.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Nos valeurs</h2>
+            </div>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-header">
+                        <div class="value-icon"><i class="fas fa-lightbulb"></i></div>
+                        <h3 class="value-title">Innovation</h3>
+                    </div>
+                    <p class="value-description">Nous repoussons les limites de la technologie pour chaque projet, en cherchant toujours des solutions créatives et avant-gardistes.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-header">
+                        <div class="value-icon"><i class="fas fa-handshake"></i></div>
+                        <h3 class="value-title">Collaboration</h3>
+                    </div>
+                    <p class="value-description">Avec nos clients, nos partenaires, et les communautés locales pour créer des solutions qui répondent aux vrais besoins.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-header">
+                        <div class="value-icon"><i class="fas fa-shield-alt"></i></div>
+                        <h3 class="value-title">Fiabilité</h3>
+                    </div>
+                    <p class="value-description">Des solutions robustes, sécurisées, testées et durables qui garantissent la satisfaction et la confiance de nos clients.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-header">
+                        <div class="value-icon"><i class="fas fa-heart"></i></div>
+                        <h3 class="value-title">Impact Social</h3>
+                    </div>
+                    <p class="value-description">Nos projets ont toujours une portée humaine et sociétale, visant à améliorer la vie des gens et des communautés.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-header">
+                        <div class="value-icon"><i class="fas fa-bolt"></i></div>
+                        <h3 class="value-title">Agilité</h3>
+                    </div>
+                    <p class="value-description">Capacité à s'adapter rapidement, apprendre et innover constamment dans un environnement technologique en évolution permanente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pillars Section -->
+    <section class="pillars-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Nos piliers technologiques</h2>
+                <p class="section-subtitle">NERIX repose sur 5 piliers complémentaires qui font notre force</p>
+            </div>
+            <div class="pillars-grid">
+                <div class="pillar-card">
+                    <div class="pillar-number">1</div>
+                    <div class="pillar-icon"><i class="fas fa-code"></i></div>
+                    <h3 class="pillar-title">Développement Web & Mobile</h3>
+                    <p class="pillar-description">Sites modernes, applications mobiles performantes, outils sur mesure pour répondre à tous vos besoins digitaux.</p>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-number">2</div>
+                    <div class="pillar-icon"><i class="fas fa-brain"></i></div>
+                    <h3 class="pillar-title">Intelligence Artificielle</h3>
+                    <p class="pillar-description">Génération de texte, NLP, chatbots, IA prédictive et automatisation pour des solutions intelligentes.</p>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-number">3</div>
+                    <div class="pillar-icon"><i class="fas fa-wifi"></i></div>
+                    <h3 class="pillar-title">IOT & Réseaux</h3>
+                    <p class="pillar-description">Solutions connectées (capteurs, domotique, drones, robotique) pour un monde plus intelligent.</p>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-number">4</div>
+                    <div class="pillar-icon"><i class="fas fa-paint-brush"></i></div>
+                    <h3 class="pillar-title">Design UI/UX</h3>
+                    <p class="pillar-description">Interfaces modernes, tests utilisateurs et prototypage rapide pour des expériences utilisateur exceptionnelles.</p>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-number">5</div>
+                    <div class="pillar-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3 class="pillar-title">Conseil & Stratégie Digitale</h3>
+                    <p class="pillar-description">Accompagnement stratégique, communication et calendrier éditorial pour une présence digitale impactante.</p>
+                </div>
+                <div class="pillar-card">
+  <div class="pillar-number">6</div>
+  <div class="pillar-icon"><i class="fas fa-helicopter"></i></div>
+  <h3 class="pillar-title">Drone & Technologies Aériennes</h3>
+  <p class="pillar-description">Conception, pilotage et innovation en systèmes de drones autonomes pour la surveillance, la livraison et la recherche scientifique.</p>
+</div>
+<div class="pillar-card">
+  <div class="pillar-number">7</div>
+  <div class="pillar-icon"><i class="fas fa-shopping-cart"></i></div>
+  <h3 class="pillar-title">Vente Électronique</h3>
+  <p class="pillar-description">
+    Conception et gestion de plateformes e-commerce innovantes pour la vente de produits et services en ligne, avec une expérience utilisateur fluide et moderne dont NerixTechStore
+  </p>
+</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Nos réalisations phares</h2>
+                <p class="section-subtitle">Découvrez quelques-uns de nos projets emblématiques</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/images/hexa.jpeg" alt="HEXACORE">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">HEXACORE</h3>
+                        <p class="project-description">Plateforme de gestion intelligente de projets & données avec dashboards personnalisés et outils collaboratifs.</p>
+                        <a href="solutions.html#hexacore" class="project-link">En savoir plus <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/images/lifesaver (1).webp" alt="LifeSaver">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">LifeSaver</h3>
+                        <p class="project-description">Application de secours géolocalisée avec bouton SOS et notification des services d'urgence.</p>
+                        <a href="solutions.html#lifesaver" class="project-link">En savoir plus <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/images/jj.jpg" alt="NERIX.AI">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">NERIX.AI</h3>
+                        <p class="project-description">Solutions d'intelligence artificielle embarquées pour l'analyse de données et l'automatisation.</p>
+                        <a href="solutions.html#ai" class="project-link">En savoir plus <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/images/qq.jpg" alt="NERIX Connect">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">NERIX Connect</h3>
+                        <p class="project-description">Pôle réseaux et objets connectés pour des solutions IOT innovantes.</p>
+                        <a href="solutions.html#connect" class="project-link">En savoir plus <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/images/ee.jpg" alt="NERIX Lab">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">NERIX Lab</h3>
+                        <p class="project-description">Pôle de prototypage et test d'innovations technologiques émergentes.</p>
+                        <a href="solutions.html#lab" class="project-link">En savoir plus <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Notre équipe</h2>
+                <p class="section-subtitle">Une équipe jeune, pluridisciplinaire, créative et technique</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-photo">
+                        <img src="assets/images/bn.jpg" alt="Directrice Technique">
+                    </div>
+                    <h3 class="member-name">ADJE ANGE</h3>
+                    <p class="member-role">CTO NERIX</p>
+                    <p class="member-bio">"La technologie doit servir à résoudre des problèmes concrets."</p>
+                    <div class="member-social">
+                        <a href="https://www.linkedin.com/in/ange-emmanuel-stephane-adjé-0015472b9"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="mailto:NerixInnov@gmail.com"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="trust-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Pourquoi nous faire confiance ?</h2>
+            </div>
+            <div class="trust-points">
+                <div class="trust-point">
+                    <div class="trust-icon"><i class="fas fa-user-tie"></i></div>
+                    <p class="trust-text">Une approche personnalisée à chaque projet, adaptée à vos besoins spécifiques et à votre secteur d'activité.</p>
+                </div>
+                <div class="trust-point">
+                    <div class="trust-icon"><i class="fas fa-headset"></i></div>
+                    <p class="trust-text">Une écoute active de vos besoins et une réactivité forte tout au long du projet.</p>
+                </div>
+                <div class="trust-point">
+                    <div class="trust-icon"><i class="fas fa-network-wired"></i></div>
+                    <p class="trust-text">Un réseau d'experts techniques, créatifs et stratégiques pour répondre à tous vos défis.</p>
+                </div>
+                <div class="trust-point">
+                    <div class="trust-icon"><i class="fas fa-map-marked-alt"></i></div>
+                    <p class="trust-text">Une forte expérience dans l'écosystème numérique africain et ses spécificités.</p>
+                </div>
+                <div class="trust-point">
+                    <div class="trust-icon"><i class="fas fa-medal"></i></div>
+                    <p class="trust-text">Une culture de l'excellence, de la documentation et du suivi client rigoureux.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section class="partners-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Nos partenaires & clients</h2>
+                <p class="section-subtitle">Nous collaborons avec des entreprises innovantes et des institutions engagées</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2 class="cta-title">Ensemble, donnons vie à vos idées</h2>
+            <p class="cta-text">Vous avez un projet ? Parlons-en dès aujourd'hui pour construire la solution technologique qui répondra à vos besoins.</p>
+            <div class="cta-buttons">
+                <a href="#" class="cta-button primary">Nous contacter <i class="fas fa-arrow-right"></i></a>
+                <a href="services.html" class="cta-button secondary">Découvrir nos services <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+   <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>À propos de NERIX</h3>
+                <p>NERIX combine technologie, créativité et intelligence pour bâtir des solutions numériques puissantes et adaptées aux réalités africaines et internationales.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#tiktok.com/@nerix54"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://www.linkedin.com/in/ange-emmanuel-stephane-adjé-0015472b9"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Nos Services</h3>
+                <a href="service.html">Développement Web</a>
+                <a href="service.html">Applications Mobiles</a>
+                <a href="service.html">Intelligence Artificielle</a>
+                <a href="service.html">E-commerce</a>
+                <a href="service.html">Design UI/UX</a>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Solutions</h3>
+                <a href="solutions.html">HEXACORE</a>
+                <a href="solutions.html">LifeSaver</a>
+                <a href="solutions.html">NERIX Lab</a>
+                <a href="solutions.html">NERIX Connect</a>
+                <a href="solutions.html">NERIX.AI</a>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Contact</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Abidjan, Côte d'Ivoire</p>
+                <a href="tel:+2250575776919"><i class="fas fa-phone"></i> +225 05 75 77 69 19</a>
+                <a href="tel:+2250575776919"><i class="fas fa-phone"></i> +225 05 03 70 55 33</a>
+                <a href="tel:+2250575776919"><i class="fas fa-phone"></i> +225 05 56 13 02 45</a>
+                <a href="mailto:NerixInnov@gmail.com"><i class="fas fa-envelope"></i>NerixInnov@gmail.com</a>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2025 NERIX. Tous droits réservés.</p>
+        </div>
+    </footer>
+  
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/apropos.js"></script>
+</body>
+</html>

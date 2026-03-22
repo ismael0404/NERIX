@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NERIX - Recrutement & Carrières</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/recrutement.css">
+    <link rel="icon" href="assets/images/ri.png">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <a href="index.html" class="logo">
+            <img src="assets/images/ri.png" alt="Logo" class="logo-img">
+        </a>
+
+        <canvas id="particle-canvas"></canvas>
+
+        <nav class="nav-links">
+            <a href="index.html">Accueil</a>
+            
+            <div class="dropdown">
+                <a href="solutions.html">Solutions <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="solutions.html#lifesaver">LIFESAVER</a>
+                    <a href="solutions.html#hexacore">HEXACORE</a>
+                    <a href="solutions.html#lab">NERIX LAB</a>
+                    <a href="solutions.html#connect">NERIX CONNECT</a>
+                    <a href="solutions.html#ai">NERIX.AI</a>
+                </div>
+            </div>
+            
+            <a href="service.html">Services</a>
+            <a href="apropos.html">À propos</a>
+            <a href="contact.html">Contact</a>
+            <a href="recru.html" class="active">Carrières</a>
+            <a href="nerixstore.html">TechStore</a>
+        </nav>
+        
+        <div class="burger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="careers-hero">
+        <div class="hero-bg" id="heroBg"  style="background-image: url('assets/images/ll.jpg'); 
+            background-size: cover; 
+            background-position: center; 
+            background-repeat: no-repeat; 
+            width: 100%; 
+            height: 100vh;" ></div>
+        <div class="particles" id="particles"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Rejoignez NERIX</h1>
+            <p class="hero-subtitle">Construisez l'avenir technologique avec nous. Chez NERIX, nous repoussons les limites de l'innovation et recherchons des talents passionnés pour nous accompagner dans cette aventure.</p>
+            <a href="#jobs" class="hero-button">Voir nos offres <i class="fas fa-arrow-down"></i></a>
+        </div>
+    </section>
+
+    <!-- Recruitment Status Section -->
+    <section class="status-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Statut de recrutement</h2>
+                <p class="section-subtitle">Découvrez nos opportunités actuelles et rejoignez notre équipe</p>
+            </div>
+            
+            <div class="status-card not-recruiting">
+                <div class="status-icon">
+                    <i class="fas fa-pause-circle"></i>
+                </div>
+                <h3 class="status-title">Recrutement en pause</h3>
+                <p class="status-text">Nous ne recrutons pas activement pour le moment, mais vous pouvez toujours nous envoyer votre candidature spontanée.</p>
+                <p class="status-update">Dernière mise à jour : 30 juin 2025</p>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Job Openings Section -->
+    <section class="jobs-section" id="jobs">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Nos offres d'emploi</h2>
+                <p class="section-subtitle">Découvrez les postes actuellement disponibles chez NERIX</p>
+            </div>
+
+            <div class="no-jobs">
+                <div class="no-jobs-icon">
+                    <i class="fas fa-user-clock"></i>
+                </div>
+                <h3 class="no-jobs-title">Aucun poste disponible actuellement</h3>
+                <p class="no-jobs-text">Nous ne recrutons pas pour le moment, mais vous pouvez nous envoyer votre candidature spontanée. Nous la conserverons et vous contacterons si une opportunité correspond à votre profil.</p>
+                <a href="https://mail.google.com/mail/?view=cm&to=NerixInnov@gmail.com" target="_blank" class="spontaneous-button">Candidature spontanée</a>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Avantages chez NERIX</h2>
+                <p class="section-subtitle">Découvrez pourquoi rejoindre NERIX est une opportunité unique</p>
+            </div>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3 class="benefit-title">Projets innovants</h3>
+                    <p class="benefit-description">Travailler sur des projets technologiques de pointe qui repoussent les limites de l'innovation en Afrique et au-delà.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="benefit-title">Formation continue</h3>
+                    <p class="benefit-description">Accès à des formations, conférences et ressources pour développer constamment vos compétences.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3 class="benefit-title">Santé & Bien-être</h3>
+                    <p class="benefit-description">Couverture santé complète et programmes de bien-être pour prendre soin de nos équipes.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-globe-africa"></i>
+                    </div>
+                    <h3 class="benefit-title">Impact social</h3>
+                    <p class="benefit-description">Contribuez à des solutions qui améliorent concrètement la vie des populations africaines.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-code-branch"></i>
+                    </div>
+                    <h3 class="benefit-title">Flexibilité</h3>
+                    <p class="benefit-description">Horaires flexibles et possibilité de télétravail pour concilier vie professionnelle et personnelle.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="benefit-title">Équipe dynamique</h3>
+                    <p class="benefit-description">Rejoignez une équipe jeune, talentueuse et passionnée par la technologie et l'innovation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recruitment Process Section -->
+    <section class="process-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Notre processus de recrutement</h2>
+                <p class="section-subtitle">Transparence et simplicité pour vous accompagner à chaque étape</p>
+            </div>
+            
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h3 class="step-title">Candidature</h3>
+                    <p class="step-description">Postulez en ligne ou envoyez-nous votre CV et lettre de motivation.</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h3 class="step-title">Évaluation</h3>
+                    <p class="step-description">Notre équipe examine votre profil sous 5 jours ouvrés.</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h3 class="step-title">Entretien</h3>
+                    <p class="step-description">Entretien téléphonique ou vidéo avec notre responsable RH.</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h3 class="step-title">Test technique</h3>
+                    <p class="step-description">Pour les postes techniques, évaluation de vos compétences.</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">5</div>
+                    <h3 class="step-title">Décision</h3>
+                    <p class="step-description">Réponse finale sous 48h après le dernier entretien.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="cta">
+        <div class="cta-content">
+            <h2 class="cta-title">Prêt à rejoindre l'aventure NERIX ?</h2>
+            <p class="cta-text">Que vous trouviez ou non un poste correspondant à votre profil, n'hésitez pas à nous contacter. Nous sommes toujours à la recherche de talents passionnés.</p>
+            <div class="cta-buttons">
+                <a href="#jobs" class="cta-button">Voir nos offres</a>
+                <a href="contact.html" class="cta-button secondary">Nous contacter</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/2250503775033" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Footer -->
+     <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>À propos de NERIX</h3>
+                <p>NERIX combine technologie, créativité et intelligence pour bâtir des solutions numériques puissantes et adaptées aux réalités africaines et internationales.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#tiktok.com/@nerix54"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://www.linkedin.com/in/ange-emmanuel-stephane-adjé-0015472b9"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Nos Services</h3>
+                <a href="service.html">Développement Web</a>
+                <a href="service.html">Applications Mobiles</a>
+                <a href="service.html">Intelligence Artificielle</a>
+                <a href="service.html">E-commerce</a>
+                <a href="service.html">Design UI/UX</a>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Solutions</h3>
+                <a href="solutions.html">HEXACORE</a>
+                <a href="solutions.html">LifeSaver</a>
+                <a href="solutions.html">NERIX Lab</a>
+                <a href="solutions.html">NERIX Connect</a>
+                <a href="solutions.html">NERIX.AI</a>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Contact</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Abidjan, Côte d'Ivoire</p>
+                <a href="tel:+2250575776919"><i class="fas fa-phone"></i> +225 05 75 77 69 19</a>
+                <a href="tel:+2250575776919"><i class="fas fa-phone"></i> +225 05 03 70 55 33</a>
+                <a href="tel:+2250575776919"><i class="fas fa-phone"></i> +225 05 56 13 02 45</a>
+                <a href="mailto:NerixInnov@gmail.com"><i class="fas fa-envelope"></i>NerixInnov@gmail.com</a>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2025 NERIX. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="js/recrutement.js"></script>
+</body>
+</html>

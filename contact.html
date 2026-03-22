@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NERIX - Contactez-nous</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+     <link rel="icon" href="assets/images/ri.png">
+     <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+    <!-- Header -->
+       <header>
+        <a href="index.html" class="logo">
+            <img src="assets/images/ri.png" alt="Logo" class="logo-img">
+        </a>
+
+            <canvas id="particle-canvas"></canvas>
+
+        <nav class="nav-links">
+            <a href="index.html">Accueil</a>
+            
+            <div class="dropdown">
+                <a href="solutions.html">Solutions <i class="fas fa-chevron-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="solutions.html#lifesaver">LIFESAVER</a>
+                    <a href="solutions.html#hexacore">HEXACORE</a>
+                    <a href="solutions.html#lab">NERIX LAB</a>
+                    <a href="solutions.html#connect">NERIX CONNECT</a>
+                    <a href="solutions.html#ai">NERIX.AI</a>
+                </div>
+            </div>
+            
+            <a href="service.html">Services</a>
+            <a href="apropos.html">À propos</a>
+            <a href="contact.html" class="active">Contact</a>
+            <a href="recru.html">Carrières</a>
+            <a href="nerixstore.html">TechStore</a>
+        </nav>
+        
+        <div class="burger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="contact-hero">
+        <div class="hero-bg" id="heroBg" style="background-image: url('assets/images/rr.jpg'); 
+            background-size: cover; 
+            background-position: center; 
+            background-repeat: no-repeat; 
+            width: 100%; 
+            height: 100vh;"  ></div>
+        <div class="particles" id="particles"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Contactez NERIX</h1>
+            <p class="hero-subtitle">Vous avez une idée, un besoin ou une mission ? Parlons-en. Notre équipe vous répond rapidement. Ensemble, construisons votre solution sur mesure.</p>
+        </div>
+    </section><br><br>
+
+    <!-- Contact Form Section -->
+    <br><br><section class="contact-form-section" id="contact-form">
+        <div class="section-container">
+            <div class="contact-container">
+                <div class="form-container">
+                    <h2 class="form-title">Envoyez-nous un message</h2>
+                    <form class="contact-form" id="nerixContactForm">
+                        <div class="form-group">
+                            <label for="name" class="form-label required">Nom complet</label>
+                            <input type="text" id="name" name="name" class="form-input" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="company" class="form-label">Entreprise / Organisation</label>
+                            <input type="text" id="company" name="company" class="form-input">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email" class="form-label required">Adresse e-mail</label>
+                            <input type="email" id="email" name="email" class="form-input" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Numéro de téléphone</label>
+                            <input type="tel" id="phone" name="phone" class="form-input">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject" class="form-label required">Sujet</label>
+                            <select id="subject" name="subject" class="form-select" required>
+                                <option value="" disabled selected>Sélectionnez un sujet</option>
+                                <option value="quote">Demande de devis</option>
+                                <option value="collaboration">Collaboration / Partenariat</option>
+                                <option value="ai-iot">Projet IA / IOT</option>
+                                <option value="ai-iot">Nos solutions</option>
+                                <option value="support">Support technique</option>
+                                <option value="other">Autre</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message" class="form-label required">Message détaillé</label>
+                            <textarea id="message" name="message" class="form-textarea" required></textarea>
+                        </div>
+                        
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="rgpd" name="rgpd" class="checkbox-input" required>
+                            <label for="rgpd" class="checkbox-label">
+                                J'accepte que mes informations soient utilisées dans le cadre de cette prise de contact conformément à notre <a href="#">politique de confidentialité</a>.
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="submit-button" id="submitButton">
+                            <span id="buttonText">Envoyer le message</span>
+                            <span id="buttonLoading" style="display:none;">
+                                <i class="fas fa-spinner fa-spin"></i> Envoi en cours...
+                            </span>
+                        </button>
+                        
+                        <div class="form-message" id="formMessage"></div>
+                    </form>
+                </div>
+                
+                <div class="contact-info">
+                    <h2 class="info-title">Coordonnées directes</h2>
+                    <div class="info-list">
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Email professionnel</h3>
+                                <p>
+                                    <a href="mailto:contact@nerix.tech">NerixInnov@gmail.com</a>
+                                    <button class="copy-button copy-tooltip" data-clipboard-text="NerixInnov@gmail.com">
+                                        <i class="far fa-copy"></i>
+                                        <span class="tooltiptext">Copié !</span>
+                                    </button>
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Téléphone</h3>
+                                <p>
+                                    <a href="tel:+225 05 03 70 55 33">+225 05 03 70 55 33</a>
+                                    <button class="copy-button copy-tooltip" data-clipboard-text="+225 05 03 70 55 33">
+                                        <i class="far fa-copy"></i>
+                                        <span class="tooltiptext">Copié !</span>
+                                    </button>
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-globe"></i>
+                            </div>
+                            <div class="info-content">
+                                <h3>Site web</h3>
+                                <p>
+                                    <a href="En cours de reglage" target="_blank">En cours de reglage</a>
+                                    <button class="copy-button copy-tooltip" data-clipboard-text="En cours de reglage">
+                                        <i class="far fa-copy"></i>
+                                        <span class="tooltiptext">Copié !</span>
+                                    </button>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Localisation</h2>
+                <p class="section-subtitle">Retrouvez-nous ou contactez-nous à distance</p>
+            </div>
+            
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3970.7552085982834!2d-4.0089504!3d5.3200235!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfc1eb9a6d5e1eb5%3A0x3a9a7a1e0d4a3b1d!2sAbidjan%2C%20C%C3%B4te%20d%27Ivoire!5e0!3m2!1sfr!2sfr!4v1620000000000!5m2!1sfr!2sfr" class="map-iframe" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+            
+            <p class="map-message">Nos équipes sont mobiles et 100% digitales, mais nous opérons principalement depuis Abidjan.</p>
+        </div>
+    </section>
+
+    <!-- Social Media Section -->
+    <section class="social-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Nos réseaux sociaux</h2>
+                <p class="section-subtitle">Connectez-vous avec nous sur les plateformes digitales</p>
+            </div>
+            
+            <div class="social-grid">
+                <div class="social-item linkedin">
+                    <div class="social-icon">
+                        <i class="fab fa-linkedin-in"></i>
+                    </div>
+                    <h3 class="social-title">LinkedIn</h3>
+                    <p class="social-username">NERIX</p>
+                    <a href="https://www.linkedin.com/company/nerix-innov" class="social-link" target="_blank">Nous suivre</a>
+                </div>
+
+                <div class="social-item tiktok">
+                    <div class="social-icon">
+                        <i class="fab fa-tiktok"></i>
+                    </div>
+                    <h3 class="social-title">TikTok</h3>
+                    <p class="social-username">nerix54</p>
+                    <a href="https://www.tiktok.com/@nerix54" class="social-link" target="_blank">Voir nos vidéos</a>
+                </div>
+                
+                <div class="social-item whatsapp">
+                    <div class="social-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3 class="social-title">WhatsApp</h3>
+                    <p class="social-username">Business</p>
+                    <a href="https://wa.me/2250503775033" class="social-link">Discuter</a>
+                </div>
+            
+            </div>
+            
+            <p class="social-cta">Suivez-nous pour découvrir nos innovations chaque semaine</p>
+        </div>
+    </section>
+
+    <!-- Careers Section -->
+    <section class="careers-section">
+        <div class="section-container">
+            <div class="careers-content">
+                <h2 class="careers-title">Travailler avec nous</h2>
+                <p class="careers-text">Vous êtes passionné(e) par la technologie, l'IA ou l'IoT ? Nous cherchons régulièrement des profils pour collaborer, développer ou innover.</p>
+                <a href="recru.html" class="careers-button">Rejoindre l'équipe <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Questions fréquentes</h2>
+                <p class="section-subtitle">Trouvez rapidement des réponses à vos questions</p>
+            </div>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">En combien de temps répondez-vous ?</div>
+                    <div class="faq-answer">
+                        <p>Nous nous engageons à répondre à toutes les demandes sous 24 à 48 heures ouvrées. Pour les demandes urgentes, vous pouvez nous contacter directement par téléphone.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">Quel type de projets acceptez-vous ?</div>
+                    <div class="faq-answer">
+                        <p>Nous accompagnons des projets dans divers domaines : développement web et mobile, intelligence artificielle, objets connectés (IoT), robotique, et solutions digitales innovantes. Si votre projet implique la technologie, nous pouvons probablement vous aider !</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">Peut-on organiser un appel ?</div>
+                    <div class="faq-answer">
+                        <p>Absolument ! Après réception de votre demande via notre formulaire ou par email, nous organiserons un appel pour discuter plus en détail de votre projet et de vos besoins.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">Quelles sont vos zones d'intervention ?</div>
+                    <div class="faq-answer">
+                        <p>Bien que basés en Côte d'Ivoire, nous travaillons avec des clients partout dans le monde. Nos solutions digitales peuvent être déployées internationalement, et nous pouvons organiser des réunions à distance.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">Proposez-vous des solutions clé en main ?</div>
+                    <div class="faq-answer">
+                        <p>Oui, nous proposons des solutions clé en main adaptées à vos besoins, de l'idée initiale au déploiement final, en passant par la conception, le développement et les tests.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer CTA -->
+    <section class="footer-cta" style="background-image: url('assets/images/fff.jpg'); 
+            background-size: cover; 
+            background-position: center; 
+            background-repeat: no-repeat; 
+            width: 100%; 
+            height: 100vh;" >
+        <div class="footer-cta-content">
+            <h2 class="footer-cta-title">NERIX, la solution intelligente à vos défis numériques</h2>
+            <p class="footer-cta-text">Une idée ? Un besoin ? Écrivez-nous dès maintenant pour discuter de votre projet.</p>
+            <a href="https://wa.me/2250503775033" class="footer-cta-button">Nous contacter <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/2250503775033" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Footer -->
+  <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>À propos de NERIX</h3>
+                <p>NERIX combine technologie, créativité et intelligence pour bâtir des solutions numériques puissantes et adaptées aux réalités africaines et internationales.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#tiktok.com/@nerix54"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://www.linkedin.com/in/ange-emmanuel-stephane-adjé-0015472b9"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Nos Services</h3>
+                <a href="service.html">Développement Web</a>
+                <a href="service.html">Applications Mobiles</a>
+                <a href="service.html">Intelligence Artificielle</a>
+                <a href="service.html">E-commerce</a>
+                <a href="service.html">Design UI/UX</a>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Solutions</h3>
+                <a href="solutions.html">HEXACORE</a>
+                <a href="solutions.html">LifeSaver</a>
+                <a href="solutions.html">NERIX Lab</a>
+                <a href="solutions.html">NERIX Connect</a>
+                <a href="solutions.html">NERIX.AI</a>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Contact</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Abidjan, Côte d'Ivoire</p>
+                <a href="tel:+2250575776919"><i class="fas fa-phone"></i> +225 05 75 77 69 19</a>
+                <a href="tel:+2250575776919"><i class="fas fa-phone"></i> +225 05 03 70 55 33</a>
+                <a href="tel:+2250575776919"><i class="fas fa-phone"></i> +225 05 56 13 02 45</a>
+                <a href="mailto:NerixInnov@gmail.com"><i class="fas fa-envelope"></i>NerixInnov@gmail.com</a>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2025 NERIX. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.8/clipboard.min.js"></script>
+
+    <script src="js/contact.js"></script>
+</body>
+</html>
